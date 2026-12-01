@@ -459,7 +459,7 @@
             "open_issues": 1,
             "owner": "cdflynn",
             "repo": "turn-layout-manager",
-            "stars": 944,
+            "stars": 943,
             "topics": [
               "android",
               "android-library",
@@ -885,7 +885,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:52:01.985Z",
+    "last_updated": "2026-12-01T04:48:43.825Z",
     "original_repository_info": {
       "archived": false,
       "description": "RecyclerView-LayoutManager Resources",
