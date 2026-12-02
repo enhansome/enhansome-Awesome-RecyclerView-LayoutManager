@@ -60,7 +60,7 @@
             "open_issues": 38,
             "owner": "Oleg-Beloy",
             "repo": "ChipsLayoutManager",
-            "stars": 3269,
+            "stars": 3268,
             "topics": [
               "android",
               "layoutmanager",
@@ -137,7 +137,7 @@
             "open_issues": 132,
             "owner": "google",
             "repo": "flexbox-layout",
-            "stars": 18265,
+            "stars": 18266,
             "topics": [
               "android",
               "android-library",
@@ -318,7 +318,7 @@
             "open_issues": 26,
             "owner": "BCsl",
             "repo": "GalleryLayoutManager",
-            "stars": 1011,
+            "stars": 1010,
             "topics": [
               "gallery",
               "layoutmanager",
@@ -365,7 +365,7 @@
             "open_issues": 22,
             "owner": "xmuSistone",
             "repo": "VegaLayoutManager",
-            "stars": 1823,
+            "stars": 1822,
             "topics": []
           },
           "title": "VegaLayoutManager",
@@ -885,7 +885,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:48:43.825Z",
+    "last_updated": "2026-12-02T12:32:25.781Z",
     "original_repository_info": {
       "archived": false,
       "description": "RecyclerView-LayoutManager Resources",
