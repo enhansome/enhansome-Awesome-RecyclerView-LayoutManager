@@ -18,7 +18,7 @@
             "open_issues": 1,
             "owner": "Cleveroad",
             "repo": "FanLayoutManager",
-            "stars": 2037,
+            "stars": 2033,
             "topics": []
           },
           "title": "FanLayoutManager",
@@ -39,7 +39,7 @@
             "open_issues": 26,
             "owner": "Azoft",
             "repo": "CarouselLayoutManager",
-            "stars": 2564,
+            "stars": 2559,
             "topics": []
           },
           "title": "CarouselLayoutManager",
@@ -60,7 +60,7 @@
             "open_issues": 38,
             "owner": "Oleg-Beloy",
             "repo": "ChipsLayoutManager",
-            "stars": 3268,
+            "stars": 3263,
             "topics": [
               "android",
               "layoutmanager",
@@ -88,7 +88,7 @@
             "open_issues": 5,
             "owner": "Chacojack",
             "repo": "HiveLayoutManager",
-            "stars": 619,
+            "stars": 620,
             "topics": []
           },
           "title": "HiveLayoutManager",
@@ -109,7 +109,7 @@
             "open_issues": 194,
             "owner": "alibaba",
             "repo": "vlayout",
-            "stars": 10706,
+            "stars": 10700,
             "topics": [
               "android",
               "layout",
@@ -137,7 +137,7 @@
             "open_issues": 132,
             "owner": "google",
             "repo": "flexbox-layout",
-            "stars": 18266,
+            "stars": 18243,
             "topics": [
               "android",
               "android-library",
@@ -183,7 +183,7 @@
             "open_issues": 44,
             "owner": "yarolegovich",
             "repo": "DiscreteScrollView",
-            "stars": 5762,
+            "stars": 5756,
             "topics": [
               "android",
               "android-development",
@@ -219,7 +219,7 @@
             "open_issues": 20,
             "owner": "500px",
             "repo": "greedo-layout-for-android",
-            "stars": 1615,
+            "stars": 1614,
             "topics": [
               "android",
               "android-recyclerview",
@@ -248,7 +248,7 @@
             "open_issues": 30,
             "owner": "mcxtzhang",
             "repo": "ZLayoutManager",
-            "stars": 2518,
+            "stars": 2515,
             "topics": [
               "card",
               "cards",
@@ -276,7 +276,7 @@
             "open_issues": 56,
             "owner": "leochuan",
             "repo": "ViewPagerLayoutManager",
-            "stars": 1744,
+            "stars": 1743,
             "topics": []
           },
           "title": "CustomLayoutManager",
@@ -297,7 +297,7 @@
             "open_issues": 2,
             "owner": "rantianhua",
             "repo": "AssembleEssay",
-            "stars": 129,
+            "stars": 128,
             "topics": []
           },
           "title": "AssembleEssay",
@@ -318,7 +318,7 @@
             "open_issues": 26,
             "owner": "BCsl",
             "repo": "GalleryLayoutManager",
-            "stars": 1010,
+            "stars": 1009,
             "topics": [
               "gallery",
               "layoutmanager",
@@ -365,7 +365,7 @@
             "open_issues": 22,
             "owner": "xmuSistone",
             "repo": "VegaLayoutManager",
-            "stars": 1822,
+            "stars": 1821,
             "topics": []
           },
           "title": "VegaLayoutManager",
@@ -407,7 +407,7 @@
             "open_issues": 3,
             "owner": "amyu",
             "repo": "StackCardLayoutManager",
-            "stars": 398,
+            "stars": 396,
             "topics": [
               "android",
               "layoutmanager",
@@ -515,7 +515,7 @@
             "open_issues": 20,
             "owner": "500px",
             "repo": "greedo-layout-for-android",
-            "stars": 1615,
+            "stars": 1614,
             "topics": [
               "android",
               "android-recyclerview",
@@ -591,7 +591,7 @@
             "open_issues": 4,
             "owner": "kHRYSTAL",
             "repo": "CircleRecyclerView",
-            "stars": 709,
+            "stars": 708,
             "topics": []
           },
           "title": "CircleRecyclerView",
@@ -617,28 +617,13 @@
           },
           "title": "StackLayoutManager",
           "first_seen": "2026-08-28T23:35:29.695Z"
-        },
-        {
-          "children": [],
-          "description": null,
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Layout Manager for Recycler View",
-            "homepage": "https://kapil93.github.io/projects/circular-layout-manager/",
-            "id": 64862763,
-            "language": "Kotlin",
-            "license": "NOASSERTION",
-            "last_commit": "2020-07-03T14:04:07Z",
-            "open_issues": 5,
-            "owner": "kapil93",
-            "repo": "Circular-Layout-Manager",
-            "stars": 189,
-            "topics": []
-          },
-          "title": "Circular-Layout-Manager",
-          "first_seen": "2026-08-28T23:35:29.695Z"
-        },
+        }
+      ],
+      "title": "Overview"
+    },
+    {
+      "description": null,
+      "items": [
         {
           "children": [],
           "description": null,
@@ -654,7 +639,7 @@
             "open_issues": 22,
             "owner": "ChenLittlePing",
             "repo": "RecyclerCoverFlow",
-            "stars": 840,
+            "stars": 839,
             "topics": [
               "android",
               "coverflow",
@@ -679,7 +664,7 @@
             "open_issues": 2,
             "owner": "CCY0122",
             "repo": "FocusLayoutManager",
-            "stars": 832,
+            "stars": 831,
             "topics": [
               "android",
               "douban",
@@ -727,7 +712,7 @@
             "open_issues": 2,
             "owner": "Spikeysanju",
             "repo": "ZoomRecylerLayout",
-            "stars": 805,
+            "stars": 803,
             "topics": [
               "android",
               "android-app",
@@ -769,7 +754,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "EchelonLayoutManager",
@@ -790,7 +775,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "SkidRightLayoutManager",
@@ -811,7 +796,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "SlideLayoutManager",
@@ -832,7 +817,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "PickerLayoutManager",
@@ -853,7 +838,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "BannerLayoutManager",
@@ -874,7 +859,7 @@
             "open_issues": 41,
             "owner": "DingMouRen",
             "repo": "LayoutManagerGroup",
-            "stars": 4966,
+            "stars": 4963,
             "topics": []
           },
           "title": "ViewPagerLayoutManager",
@@ -885,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:32:25.781Z",
+    "last_updated": "2027-01-01T21:27:00.542Z",
     "original_repository_info": {
       "archived": false,
       "description": "RecyclerView-LayoutManager Resources",
